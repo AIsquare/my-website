@@ -128,7 +128,7 @@ The result is a SPRINT fine-tuned reasoning model that has learned to structure 
 ---
 
 ## 2. Inference Framework: Using the Learned Ability
-![SPRINT Training Pipeline](./public/articles/sprint/sprint_inference_framework.png)
+![SPRINT Training Pipeline](../public/articles/sprint/sprint_inference_framework.png)
 
 Training teaches the model how to organize reasoning for parallel execution. Inference is where that capability is actually used.
 
