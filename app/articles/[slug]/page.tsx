@@ -159,17 +159,20 @@ export default async function ArticlePage({
                      *   /articles/<article-id>/image.png
                      */
 
+                    const publicAssetPrefix = '../public/';
                     const imageSrc =
-                    typeof src !== 'string'
-                       ? ''
+                      typeof src !== 'string'
+                        ? ''
                         : src.startsWith('/') ||
-                          src.startsWith('http://') ||
-                          src.startsWith('https://')
-                        ? src
-                        : `/articles/${article.id}/${src.replace(
-                            /^\.?\//,
-                            ''
-                          )}`;
+                            src.startsWith('http://') ||
+                            src.startsWith('https://')
+                          ? src
+                          : src.startsWith(publicAssetPrefix)
+                            ? `/${src.slice(publicAssetPrefix.length)}`
+                            : `/articles/${article.id}/${src.replace(
+                                /^\.?\//,
+                                ''
+                              )}`;
 
                     return (
                       // eslint-disable-next-line @next/next/no-img-element

@@ -17,6 +17,17 @@ export interface Article {
 
 export const ARTICLES_DATA: Article[] = [
   {
+    id: 'sprint',
+    title: 'SPRINT: Teaching Reasoning Models to Think in Parallel',
+    date: 'Nov 2026',
+    format: 'md',
+    category: 'LLM Reasoning & Agents',
+    readTime: '5 min read',
+    tags: ['SPRINT', 'Reasoning Models', 'Parallel Execution', 'LLM Agents'],
+    excerpt:
+      'An overview of SPRINT, a framework that teaches reasoning models to identify independent subtasks and execute them in parallel.',
+  },
+  {
   id: 'vllm-pagedattention-hidden-memory-problem',
   title: 'vLLM and PagedAttention: The Hidden Memory Problem Behind LLM Inference',
   date: 'Oct 06, 2026',
