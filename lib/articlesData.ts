@@ -17,6 +17,18 @@ export interface Article {
 
 export const ARTICLES_DATA: Article[] = [
   {
+    id: 'dgm',
+    title: 'Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents',
+    date: 'Dec 2026',
+    format: 'md',
+    category: 'AI Agents & Self-Improvement',
+    readTime: '19 min read',
+    tags: ['Darwin Gödel Machine', 'AI Agents', 'Self-Improvement', 'Coding Agents'],
+    excerpt:
+      'An analysis of the Darwin Gödel Machine, a framework that evolves coding agents through self-modification, empirical evaluation, and open-ended exploration.',
+    contentFile: 'DGM.md',
+  },
+  {
     id: 'sprint',
     title: 'SPRINT: Teaching Reasoning Models to Think in Parallel',
     date: 'Nov 2026',
